@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1 id="code1"></h1>
+   <h1 id="code2"></h1>
+   <h1 id="code3"></h1>
+   <h1 id="code4"></h1>
+   <h1 id="code5"></h1>
+   <h1 id="code6"></h1>
+   <h1 id="code7"></h1>
+   <h1 id="code8"></h1>
+
+
+   <script>
+
+    var fruits = ["Apple", "Mango","Guava", "orang", "Banana"]
+
+    var foods = ["Rice", "Fish", "Vegetable", "Sweets"]
+
+    document.getElementById("code1").innerHTML = fruits
+
+    fruits.pop()
+    document.getElementById("code2").innerHTML = fruits
+
+    fruits.push("grapes")
+    document.getElementById("code3").innerHTML = fruits
+
+    fruits.shift()
+    document.getElementById("code4").innerHTML = fruits
+   
+   fruits.unshift("Coconut")
+    document.getElementById("code5").innerHTML = fruits
+
+    fruits.splice(2,2, "Dates","Lychee")
+    document.getElementById("code6").innerHTML = fruits
+
+    var maege = fruits.concat(foods)
+    document.getElementById("code7").innerHTML = maege
+    
+    
+   </script>
+</body>
+</html>
